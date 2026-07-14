@@ -1,0 +1,32 @@
+name: 产品反馈
+about: 提交使用场景、兼容性或产品边界建议
+labels: [feedback]
+body:
+  - type: markdown
+    attributes:
+      value: 请勿提交 API Key、Token、密码、私人文件、客户数据或设备序列号。
+  - type: dropdown
+    id: type
+    attributes:
+      label: 反馈类型
+      options:
+        - 使用场景
+        - 跨平台兼容
+        - 数据与隐私
+        - 产品边界
+        - 其他建议
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: 背景与问题
+      description: 请描述你的目标、使用环境和遇到的问题，不要包含敏感信息。
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 期望结果
+    validations:
+      required: true
